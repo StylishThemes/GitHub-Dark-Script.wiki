@@ -1,1 +1,87 @@
-Welcome to the GitHub-Dark-Script wiki!
+Home | [[Install]]
+
+## Using the Script
+
+Once GitHub Dark Script is installed, open the options menu by clicking on your avatar &amp; choosing "GitHub Dark Settings"
+
+![2015-12-17 21_03_46-stylishthemes_github-dark-script](https://cloud.githubusercontent.com/assets/136959/11888803/9d0eb8f8-a507-11e5-8e96-d56f1b8e1ac2.png)
+
+These ares are the same as the Stylish userstyle options with two additions: Enable and Wrap (explained below)
+
+![2015-12-17 21_10_36-github](https://cloud.githubusercontent.com/assets/136959/11889559/27b6463a-a510-11e5-833d-c727ec563082.png)
+
+### Enable GitHub-Dark
+
+* Uncheck the checkbox to disable the GitHub-Dark script. Enabled by default.
+* You must click on "Apply Changes" before the settings take effect.
+* Enabled by default.
+
+### Color
+
+* Click inside the input to either enter a hex color or choose a color using the colorpicker.
+* You must click on "Apply Changes" before the settings take effect.
+* The default color is `#4183C4`.
+
+### Background image
+
+* Enter a URL or [image data URI](https://css-tricks.com/data-uris/) (without quotes) to set the background image.
+* There are restrictions on images that can be used due to GitHubs Content Security Policy. See [this reference](https://github.com/StylishThemes/GitHub-Dark/wiki/Image) for more details & alternatives.
+* You can also click on the "?" link to get to that same reference page.
+* You must click on "Apply Changes" before the settings take effect.
+
+### Background type
+
+* There are two options: "Tiled" and "Fit window"
+* Tiled - this option adds sets the background image to repeat, makes the size "auto" and sets the starting position at the top left corner.
+* Fit window - this option does not allow the background image to repeat, sets the size to "cover" meaning it makes the background image as small as possible while ensuring that both dimensions are greater than or equal to the corresponding size of the container. This option also sets the starting position to the top center.
+* You must click on "Apply Changes" before the settings take effect.
+
+
+### Background image attachment
+
+* These are two options: "Scroll" and "Fixed"
+* Scroll - the background image will scroll as the page scrolls; horizontal and vertical.
+* Fixed - the background image remains fixed no matter how the page scrolls.
+* You must click on "Apply Changes" before the settings take effect.
+
+### Code theme
+
+* There are numerous code syntax highlighting themes available.
+* Choose one & click on "Apply Changes" to get the theme to take effect.
+* To see all available themes, use [this demo](https://stylishthemes.github.io/GitHub-Dark/).
+* To [request a theme](https://github.com/StylishThemes/GitHub-Dark/issues), or submit a theme (using [this template](https://github.com/StylishThemes/GitHub-Dark/blob/master/themes/template/template.css); please see the [contributing guidelines](https://github.com/StylishThemes/GitHub-Dark/blob/master/CONTRIBUTING.md) first).
+
+### Code font name
+
+* Add the name of a system installed font (check out [this list](http://www.cssfontstack.com/)).
+* You can also click on the "?" link to get to that same page with a list.
+* This script *does not* load external fonts, so only already-installed fonts will work.
+* You must click on "Apply Changes" before the settings take effect.
+
+### Code tab size
+
+* When code uses tabs, the number of spaces the tab uses can be set using this option.
+* Internally, this uses the css "tab-size" setting, but this only applies to code blocks.
+* You must click on "Apply Changes" before the settings take effect.
+
+### Code wrap
+
+* When checked, code that extends beyond the code block horizontally will wrap to the next line.
+* By default, the style is set to wrap all code.
+* Icon
+  * Each code block will have an attached icon in the upper right corner (![2015-12-17 22_37_17-ideas issue 1 stylishthemes_github-dark-script](https://cloud.githubusercontent.com/assets/136959/11889424/c92876ac-a50e-11e5-915f-39fec5885442.png)).
+  * When the icon is hovered and code wrapping is enabled, the icon will turn green.
+  * When the icon is hovered and code wrapping is disabled, the icon will turn red.
+  * Clicking on the icon will toggle code wrapping.
+
+### Apply Changes
+
+* Clicking this button will apply any changes made to the options.
+* If needed, a new syntax highlighting theme will be loaded.
+* All options are saved to local storage using "GitHubDark" as a key.
+
+### Force Update
+
+* By default, this script checks GitHub-Dark's version number contained in its [package.json](https://github.com/StylishThemes/GitHub-Dark/blob/master/package.json#L3) once per day (twenty-four hours).
+* If an update is available and the script is still within its twenty-four hour period, click this button to force a new `package.json` check. It will update the github dark core style & themes as needed.
+
