@@ -6,7 +6,7 @@ Once GitHub Dark Script is installed, open the options menu by clicking on your 
 
 ![2015-12-17 21_03_46-stylishthemes_github-dark-script](https://cloud.githubusercontent.com/assets/136959/11888803/9d0eb8f8-a507-11e5-8e96-d56f1b8e1ac2.png)
 
-These ares are the same as the Stylish userstyle options with two additions: Enable and Wrap (explained below)
+These options are the same as the Stylish userstyle options with two additions: Enable and Wrap (explained below)
 
 ![2015-12-17 21_10_36-github](https://cloud.githubusercontent.com/assets/136959/11889559/27b6463a-a510-11e5-833d-c727ec563082.png)
 
