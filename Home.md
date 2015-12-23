@@ -16,6 +16,11 @@ These options are the same as the [Stylish userstyle options](https://userstyles
 * You must click on "Apply Changes" before the settings take effect.
 * Enabled by default.
 
+### Use development version
+
+* This check box works in conjunction with the "Force Update Style". When checked, the style from the GitHub-Dark "master" branch (which is in developement) will be loaded instead of the stable style contained in the "gh-pages" branch.
+* The state of this checkbox is not saved and will only temporarily be set.
+
 ### Color
 
 * Click inside the input to either enter a hex color or choose a color using the colorpicker.
@@ -35,7 +40,6 @@ These options are the same as the [Stylish userstyle options](https://userstyles
 * Tiled - this option adds sets the background image to repeat, makes the size "auto" and sets the starting position at the top left corner.
 * Fit window - this option does not allow the background image to repeat, sets the size to "cover" meaning it makes the background image as small as possible while ensuring that both dimensions are greater than or equal to the corresponding size of the container. This option also sets the starting position to the top center.
 * You must click on "Apply Changes" before the settings take effect.
-
 
 ### Background image attachment
 
@@ -74,14 +78,14 @@ These options are the same as the [Stylish userstyle options](https://userstyles
   * When the icon is hovered and code wrapping is disabled, the icon will turn red.
   * Clicking on the icon will toggle code wrapping.
 
-### Apply Changes
+### Reset All Settings
 
-* Clicking this button will apply any changes made to the options.
-* If needed, a new syntax highlighting theme will be loaded.
-* All options are saved to local storage using "GitHubDark" as a key.
+* Clicking this button will modify all settings back to their default values.
+* This can not be undone, so make sure to save the URL to your background image, or remember the set color, if you wish to restore them.
+* Using this button will not refresh the style that has already been saved.
 
 ### Force Update
 
-* By default, this script checks GitHub-Dark's version number contained in its [package.json](https://github.com/StylishThemes/GitHub-Dark/blob/master/package.json#L3) once per day (twenty-four hours).
-* If an update is available and the script is still within its twenty-four hour period, click this button to force a new `package.json` check. It will update the github dark core style & themes as needed.
-
+* By default, this script checks GitHub-Dark's version number contained in its [package.json](https://github.com/StylishThemes/GitHub-Dark/blob/master/package.json#L3) a maximum of once per day (twenty-four hours).
+* If an update is available and the script is still within its twenty-four hour period, click this button ignore the set version and load the github dark core style.
+* Check the "Use development version" checkbox to load the style from the "master" branch; or leave unchecked to get the latest style in the "gh-pages" branch.
