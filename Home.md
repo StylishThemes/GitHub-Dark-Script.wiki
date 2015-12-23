@@ -2,7 +2,7 @@ Home | [[Install]]
 
 ## Using the Script
 
-Once GitHub Dark Script is installed, open the options menu by clicking on your avatar &amp; choosing "GitHub Dark Settings", or by pressing <kbd>g</kbd>, then <kbd>o</kdb> within one second of each other.
+Once GitHub Dark Script is installed, open the options menu by clicking on your avatar &amp; choosing "GitHub Dark Settings", or by pressing <kbd>g</kbd>, then <kbd>o</kbd> within one second of each other.
 
 ![2015-12-17 21_03_46-stylishthemes_github-dark-script](https://cloud.githubusercontent.com/assets/136959/11888803/9d0eb8f8-a507-11e5-8e96-d56f1b8e1ac2.png)
 
