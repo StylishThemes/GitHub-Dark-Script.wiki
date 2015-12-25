@@ -16,11 +16,6 @@ These options are the same as the [Stylish userstyle options](https://userstyles
 * You must click on "Apply Changes" before the settings take effect.
 * Enabled by default.
 
-### Use development version
-
-* This check box works in conjunction with the "Force Update Style". When checked, the style from the GitHub-Dark "master" branch (which is in developement) will be loaded instead of the stable style contained in the "gh-pages" branch.
-* The state of this checkbox is not saved and will only temporarily be set.
-
 ### Color
 
 * Click inside the input to either enter a hex color or choose a color using the colorpicker.
@@ -88,4 +83,3 @@ These options are the same as the [Stylish userstyle options](https://userstyles
 
 * By default, this script checks GitHub-Dark's version number contained in its [package.json](https://github.com/StylishThemes/GitHub-Dark/blob/master/package.json#L3) a maximum of once per day (twenty-four hours).
 * If an update is available and the script is still within its twenty-four hour period, click this button ignore the set version and load the github dark core style.
-* Check the "Use development version" checkbox to load the style from the "master" branch; or leave unchecked to get the latest style in the "gh-pages" branch.
