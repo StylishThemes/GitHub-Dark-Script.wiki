@@ -87,6 +87,6 @@ These options are the same as the [Stylish userstyle options](https://userstyles
 
 ## Keyboard shortcuts
 
-* Open settings panel: <kbd>g</kbd>, then <kbd>0</kbd> within one second of each other
-* Toggle GitHub Dark style: <kbd>g</kbd>, then <kbd>0</kbd> within one second of each other.
+* Open settings panel: <kbd>g</kbd>, then <kbd>0</kbd> (zero) within one second of each other
+* Toggle GitHub Dark style: <kbd>g</kbd>, then <kbd>-</kbd> (minus) within one second of each other.
 * Press <kbd>?</kbd> to see these and other built-in GitHub shortcuts.
