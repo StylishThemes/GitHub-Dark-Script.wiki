@@ -2,7 +2,7 @@ Home | [[Install]]
 
 ## Using the Script
 
-Once GitHub Dark Script is installed, open the options menu by clicking on your avatar &amp; choosing "GitHub Dark Settings", or by pressing <kbd>g</kbd>, then <kbd>0</kbd> within one second of each other.
+Once GitHub Dark Script is installed, open the options menu by clicking on your avatar &amp; choosing "GitHub Dark Settings", or by pressing <kbd>g</kbd>, then <kbd>0</kbd> (zero) within one second of each other.
 
 ![menu item](https://cloud.githubusercontent.com/assets/136959/11888803/9d0eb8f8-a507-11e5-8e96-d56f1b8e1ac2.png)
 
@@ -15,6 +15,7 @@ These options are the same as the [Stylish userstyle options](https://userstyles
 * Uncheck the checkbox to disable the GitHub-Dark script. Enabled by default.
 * You must click on "Apply Changes" before the settings take effect.
 * Enabled by default.
+* This setting can also be toggled using a keyboard shortcut. Press <kbd>g</kbd>, then <kbd>-</kbd> (minus) within one second of each other.
 
 ### Color
 
@@ -83,3 +84,9 @@ These options are the same as the [Stylish userstyle options](https://userstyles
 
 * By default, this script checks GitHub-Dark's version number contained in its [package.json](https://github.com/StylishThemes/GitHub-Dark/blob/master/package.json#L3) a maximum of once per day (twenty-four hours).
 * If an update is available and the script is still within its twenty-four hour period, click this button ignore the set version and load the github dark core style.
+
+## Keyboard shortcuts
+
+* Open settings panel: <kbd>g</kbd>, then <kbd>0</kbd> within one second of each other
+* Toggle GitHub Dark style: <kbd>g</kbd>, then <kbd>0</kbd> within one second of each other.
+* Press <kbd>?</kbd> to see these and other built-in GitHub shortcuts.
