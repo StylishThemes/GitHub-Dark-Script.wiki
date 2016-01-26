@@ -67,7 +67,7 @@ These options are the same as the [Stylish userstyle options](https://userstyles
 ### Code wrap
 
 * When checked, code that extends beyond the code block horizontally will wrap to the next line.
-* By default, the style is set to wrap all code.
+* By default, the style is set to *not wrap* code (changed in script v1.0.0-beta; GitHub-Dark css v1.14.45. See [issue #253](https://github.com/StylishThemes/GitHub-Dark/issues/253)).
 * Icon
   * Each code block will have an attached icon in the upper right corner (![2015-12-17 22_37_17-ideas issue 1 stylishthemes_github-dark-script](https://cloud.githubusercontent.com/assets/136959/11889424/c92876ac-a50e-11e5-915f-39fec5885442.png)).
   * When the icon is hovered and code wrapping is enabled, the icon will turn green.
