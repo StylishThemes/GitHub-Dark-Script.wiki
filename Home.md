@@ -13,14 +13,14 @@ These options are the same as the [Stylish userstyle options](https://userstyles
 ### Enable GitHub-Dark
 
 * Uncheck the checkbox to disable the GitHub-Dark script. Enabled by default.
-* You must click on "Apply Changes" before the settings take effect.
 * Enabled by default.
 * This setting can also be toggled using a keyboard shortcut. Press <kbd>g</kbd>, then <kbd>-</kbd> (minus) within one second of each other.
+* When using the keyboard shortcut, the state is not maintained once the page has reloaded. It was meant to temporarily disable the dark style for comparison. If you want to maintain the disabled state, use the checkbox in the panel.
 
 ### Color
 
 * Click inside the input to either enter a hex color or choose a color using the colorpicker.
-* You must click on "Apply Changes" before the settings take effect.
+* The setting will take effect once the mouse has been released (mouseup).
 * The default color is `#4183C4`.
 
 ### Background image
@@ -28,26 +28,26 @@ These options are the same as the [Stylish userstyle options](https://userstyles
 * Enter a URL or [image data URI](https://css-tricks.com/data-uris/) (without quotes) to set the background image.
 * There are restrictions on images that can be used due to GitHubs Content Security Policy. See [this reference](https://github.com/StylishThemes/GitHub-Dark/wiki/Image) for more details & alternatives.
 * You can also click on the "?" link to get to that same reference page.
-* You must click on "Apply Changes" before the settings take effect.
+* The image will be immediately applied, if it can be loaded.
 
 ### Background type
 
 * There are two options: "Tiled" and "Fit window"
 * Tiled - this option adds sets the background image to repeat, makes the size "auto" and sets the starting position at the top left corner.
 * Fit window - this option does not allow the background image to repeat, sets the size to "cover" meaning it makes the background image as small as possible while ensuring that both dimensions are greater than or equal to the corresponding size of the container. This option also sets the starting position to the top center.
-* You must click on "Apply Changes" before the settings take effect.
+* The setting will immediately take effect.
 
 ### Background image attachment
 
 * These are two options: "Scroll" and "Fixed"
 * Scroll - the background image will scroll as the page scrolls; horizontal and vertical.
 * Fixed - the background image remains fixed no matter how the page scrolls.
-* You must click on "Apply Changes" before the settings take effect.
+* The setting will immediately take effect.
 
 ### Code theme
 
 * There are numerous code syntax highlighting themes available.
-* Choose one & click on "Apply Changes" to get the theme to take effect.
+* The setting will immediately take effect once the selected theme has loaded.
 * To see all available themes, use [this demo](https://stylishthemes.github.io/GitHub-Dark/).
 * To [request a theme](https://github.com/StylishThemes/GitHub-Dark/issues), or submit a theme (using [this template](https://github.com/StylishThemes/GitHub-Dark/blob/master/themes/template/template.css); please see the [contributing guidelines](https://github.com/StylishThemes/GitHub-Dark/blob/master/CONTRIBUTING.md) first).
 
@@ -56,13 +56,13 @@ These options are the same as the [Stylish userstyle options](https://userstyles
 * Add the name of a system installed font (check out [this list](http://www.cssfontstack.com/)).
 * You can also click on the "?" link to get to that same page with a list.
 * This script *does not* load external fonts, so only already-installed fonts will work.
-* You must click on "Apply Changes" before the settings take effect.
+* The setting will immediately take effect.
 
 ### Code tab size
 
 * When code uses tabs, the number of spaces the tab uses can be set using this option.
 * Internally, this uses the css "tab-size" setting, but this only applies to code blocks.
-* You must click on "Apply Changes" before the settings take effect.
+* The setting will immediately take effect.
 
 ### Code wrap
 
@@ -84,6 +84,7 @@ These options are the same as the [Stylish userstyle options](https://userstyles
 
 * By default, this script checks GitHub-Dark's version number contained in its [package.json](https://github.com/StylishThemes/GitHub-Dark/blob/master/package.json#L3) a maximum of once per day (twenty-four hours).
 * If an update is available and the script is still within its twenty-four hour period, click this button ignore the set version and load the github dark core style.
+* A drop-up menu is included which reveals an empty text box. Paste in a complete ["raw" GitHub Dark style](https://github.com/StylishThemes/GitHub-Dark/blob/master/github-dark.css), with included changes to test. Then press the "Force Update Style" button to apply it. This modified style is only available until the page is reloaded - most GitHub pages are loaded via ajax.
 
 ## Keyboard shortcuts
 
