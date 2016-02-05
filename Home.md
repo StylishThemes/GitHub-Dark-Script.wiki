@@ -8,7 +8,7 @@ Once GitHub Dark Script is installed, open the options menu by clicking on your 
 
 These options are the same as the [Stylish userstyle options](https://userstyles.org/styles/37035/github-dark) with two additions: Enable and Wrap (explained below)
 
-![github-dark script settings panel](https://cloud.githubusercontent.com/assets/136959/11998957/951061c0-aa79-11e5-87aa-2dec4afcca1f.png)
+![github-dark script settings panel](https://cloud.githubusercontent.com/assets/136959/12854563/fdaf38bc-cbff-11e5-88b3-ceb8d1a19a9f.png)
 
 ### Enable GitHub-Dark
 
