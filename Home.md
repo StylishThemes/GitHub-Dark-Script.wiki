@@ -84,7 +84,7 @@ These options are the same as the [Stylish userstyle options](https://userstyles
 
 * By default, this script checks GitHub-Dark's version number contained in its [package.json](https://github.com/StylishThemes/GitHub-Dark/blob/master/package.json#L3) a maximum of once per day (twenty-four hours).
 * If an update is available and the script is still within its twenty-four hour period, click this button ignore the set version and load the github dark core style.
-* A drop-up menu is included which reveals an empty text box. Paste in a complete ["raw" GitHub Dark style](https://github.com/StylishThemes/GitHub-Dark/blob/master/github-dark.css), with included changes to test. The style will automatically be processed and applied (triggered by a "paste" event). This modified style is only available until the page is reloaded - most GitHub pages are loaded via ajax.
+* A drop-up menu button is included which reveals an empty text box. Paste in a complete ["raw" GitHub Dark style](https://github.com/StylishThemes/GitHub-Dark/blob/master/github-dark.css), with included changes to test. The style will automatically be processed and applied (triggered by a "paste" event). This modified style is *only available until* the page is reloaded - most GitHub pages are loaded via ajax.
 
 ## Keyboard shortcuts
 
