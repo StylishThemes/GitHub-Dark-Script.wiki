@@ -25,7 +25,7 @@ Every comment block will have a monospace font toggle button added to the toolba
 
 Clicking the toggle button will change the textarea font from the default font to a monospaced font.
 
-When the monospace font is applied, the following css is applied:
+When the monospace font toggle is active, the following css is applied:
 
 ```css
 font-family: Menlo, Inconsolata, "Droid Mono", monospace !important; font-size: 1em !important;
