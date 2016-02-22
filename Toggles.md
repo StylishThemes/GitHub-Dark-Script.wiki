@@ -1,5 +1,7 @@
 [[Home]] | Toggles | [[Install]]
 
+Sections: [Code Wrap Toggle](#code-wrap-toggle) | [Monospace Font Toggle](#monospace-font-toggle) | [Diff File View Toggle](#diff-file-view-toggle)
+
 GitHub-Dark Script currently includes three toggles:
 
 # Code Wrap Toggle
@@ -17,7 +19,7 @@ Clicking on the icon will toggle code wrapping for only that block of code.
 
 ![code-wrap](https://cloud.githubusercontent.com/assets/136959/13207634/20a15020-d8d6-11e5-9b5d-f41ee651e4bf.gif)
 
-# Monospace font Toggle
+# Monospace Font Toggle
 
 Every comment block will have a monospace font toggle button added to the toolbar.
 
