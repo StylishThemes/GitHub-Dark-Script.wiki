@@ -1,4 +1,4 @@
-[[Home]] | Install
+[[Home]] | [[Toggles]] | Install
 
 1. Remove "GitHub Dark" from Stylish, if both are loaded, this script will not override Stylish.
 

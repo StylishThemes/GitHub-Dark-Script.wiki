@@ -1,8 +1,8 @@
-Home | [[Install]]
+Home | [[Toggles]] | [[Install]]
 
 Sections: [Using the Script](#using-the-script) ( [Enable GitHub-Dark](#enable-github-dark) | [Color](#color) | [Background image](#background-image) | [Background type](#background-type) | [Background image attachment](#background-image-attachment) | [Code theme](#code-theme) | [Code font name](#code-font-name) | [Code tab size](#code-tab-size) | [Code wrap](#code-wrap) | [Reset All Settings](#reset-all-settings) | [Force Update](#force-update) ) | [Keyboard shortcuts](#keyboard-shortcuts)
 
-## Using the Script
+## Script Setup
 
 Once GitHub Dark Script is installed, open the options menu by clicking on your avatar &amp; choosing "GitHub Dark Settings", or by pressing <kbd>g</kbd>, then <kbd>0</kbd> (zero) within one second of each other.
 
