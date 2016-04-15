@@ -19,6 +19,8 @@ Clicking on the icon will toggle code wrapping for only that block of code.
 
 ![code-wrap](https://cloud.githubusercontent.com/assets/136959/13207634/20a15020-d8d6-11e5-9b5d-f41ee651e4bf.gif)
 
+Install this toggle separately from [GreasyFork](https://greasyfork.org/en/scripts/18789-github-toggle-code-wrap).
+
 # Monospace Font Toggle
 
 Every comment block will have a monospace font toggle button added to the toolbar.
@@ -33,6 +35,8 @@ When the monospace font toggle is active, the following css is applied:
 font-family: Menlo, Inconsolata, "Droid Mono", monospace !important; font-size: 1em !important;
 ```
 
+Install this toggle separately from [GreasyFork](https://greasyfork.org/en/scripts/18787-github-monospace-font-toggle).
+
 # Diff File View Toggle
 
 When viewing a commit diff, a file toggle button is added to each file header.
@@ -44,3 +48,5 @@ Click on the toggle button to either collapse or expand that file block, or use 
 ![diff-collapse](https://cloud.githubusercontent.com/assets/136959/13207980/14076238-d8da-11e5-8ad9-95b0ede74aa3.gif)
 
 Try it on [this page](https://github.com/StylishThemes/GitHub-Dark/commit/d410303d93340429c83502bbe5a936ad3b1f3b0d)!
+
+Install this toggle separately from [GreasyFork](https://greasyfork.org/en/scripts/18788-github-diff-file-toggle).
