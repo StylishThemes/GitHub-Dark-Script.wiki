@@ -1,6 +1,6 @@
 Home | [[Toggles]] | [[Install]]
 
-Sections: [Using the Script](#using-the-script) ( [Enable GitHub-Dark](#enable-github-dark) | [Color](#color) | [Background image](#background-image) | [Background type](#background-type) | [Background image attachment](#background-image-attachment) | [Code theme](#code-theme) | [Code font name](#code-font-name) | [Code tab size](#code-tab-size) | [Code wrap](#code-wrap) | [Reset All Settings](#reset-all-settings) | [Force Update](#force-update) ) | [Keyboard shortcuts](#keyboard-shortcuts)
+Sections: [Using the Script](#using-the-script) ( [Enable GitHub-Dark](#enable-github-dark) | [Color](#color) | [Background image](#background-image) | [Background type](#background-type) | [Background image attachment](#background-image-attachment) | [Code theme](#code-theme) | [Code font name](#code-font-name) | [Code tab size](#code-tab-size) | [Code wrap](#code-wrap) | [Toggle code wrap](#toggle-code-wrap) | [Toggle monospace font](#toggle-monospace-font) | [Toggle diff files](#toggle-diff-files) | [Reset All Settings](#reset-all-settings) | [Force Update](#force-update) ) | [Keyboard shortcuts](#keyboard-shortcuts) | [Debugging](#debugging)
 
 ## Script Setup
 
@@ -14,10 +14,10 @@ These options are the same as the [Stylish userstyle options](https://userstyles
 
 ### Enable GitHub-Dark
 
-* Uncheck the checkbox to disable the GitHub-Dark script. Enabled by default.
-* Enabled by default.
+* Click the checkbox to toggle the GitHub-Dark script on or off.
+* The script is enabled by default.
 * This setting can also be toggled using a keyboard shortcut. Press <kbd>g</kbd>, then <kbd>-</kbd> (minus) within one second of each other.
-* When using the keyboard shortcut, the state is not maintained once the page has reloaded. It was meant to temporarily disable the dark style for comparison. If you want to maintain the disabled state, use the checkbox in the panel.
+* When using the keyboard shortcut, the state is not maintained once the page has reloaded. It was meant to temporarily disable the dark style for comparison. If you want to maintain the disabled state, click the checkbox in the panel.
 
 ### Color
 
@@ -57,7 +57,10 @@ These options are the same as the [Stylish userstyle options](https://userstyles
 
 * Add the name of a system installed font (check out [this list](http://www.cssfontstack.com/)).
 * You can also click on the "?" link to get to that same page with a list.
-* This script *does not* load external fonts, so only already-installed fonts will work.
+* To add more than one font to the stack:
+  * Internally, the custom font name is wrapped in quotes just in case a font name like `Lucida Console` is used.
+  * So for multiple fonts, separate each name with a quote-comma-quote (e.g. `Menlo","Monaco`).
+* This script *does not* load external fonts, so only already-installed system fonts will work.
 * The setting will immediately take effect.
 
 ### Code tab size
@@ -68,7 +71,7 @@ These options are the same as the [Stylish userstyle options](https://userstyles
 
 ### Code wrap
 
-* When checked, code that extends beyond the code block horizontally will wrap to the next line.
+* When enabled, code that extends beyond the code block horizontally will wrap to the next line.
 * By default, the style is set to *not wrap* code (changed in script v1.0.0-beta; GitHub-Dark css v1.14.45. See [issue #253](https://github.com/StylishThemes/GitHub-Dark/issues/253)).
 * Icon
   * Each code block will have an attached icon in the upper right corner (![2015-12-17 22_37_17-ideas issue 1 stylishthemes_github-dark-script](https://cloud.githubusercontent.com/assets/136959/11889424/c92876ac-a50e-11e5-915f-39fec5885442.png)).
@@ -76,20 +79,57 @@ These options are the same as the [Stylish userstyle options](https://userstyles
   * When the icon is hovered and code wrapping is disabled, the icon will turn red.
   * Clicking on the icon will toggle code wrapping.
 
+### Toggle code wrap
+
+* When enabled, a code wrap toggle button is added to every code block on the page.
+* Clicking the button will target that individual code block and toggle the code wrapping.
+* The state of the toggles are not saved, so reloading the page will reset it.
+* For more details, please see the [code wrap toggle](https://github.com/StylishThemes/GitHub-Dark-Script/wiki/Toggles#code-wrap-toggle) documentation.
+
+### Toggle monospace font
+
+* When enabled, a monospace font toggle button is added to every comment block on the page - found on issue or file diff pages.
+* Clicking the button will change the font inside the comment text area to a monospace font or back to the default.
+* The state of the toggles are not saved, so reloading the page will reset it.
+* For more details, please see the [monospace font toggle](https://github.com/StylishThemes/GitHub-Dark-Script/wiki/Toggles#monospace-font-toggle) documentation.
+
+### Toggle diff files
+
+* When enabled, toggle buttons are added to each file block found on a file diff page.
+* Clicking the button will toggle (expand or collapse) the code block.
+* In "enabled" mode, click or <kbd>Shift</kbd> + click will toggle code blocks to match the state of the clicked on button.
+* In "accordion" mode, all but the first file block will collapse. Clicking on any toggle expand the file and collapse all others.
+* The state of the toggles are not saved, so reloading the page will reset it.
+* For more details, please see the [diff file view toggle](https://github.com/StylishThemes/GitHub-Dark-Script/wiki/Toggles#diff-file-view-toggle) documentation.
+
+### Force Update
+
+* By default, this script checks GitHub-Dark's version number contained in its [package.json](https://github.com/StylishThemes/GitHub-Dark/blob/master/package.json#L3) a maximum of once per day (twenty-four hours).
+* If an update is available and the script is still within its twenty-four hour period, clicking this button will immediately load the github dark core style & refresh the selected theme.
+* A drop-up menu button is included which reveals an empty text box. Paste in a complete ["raw" GitHub Dark style](https://github.com/StylishThemes/GitHub-Dark/blob/master/github-dark.css), with included changes to test. The style will automatically be processed and applied (triggered by a "paste" event). This modified style is *only available until* the page is reloaded - most GitHub pages are loaded via ajax.
+
 ### Reset All Settings
 
 * Clicking this button will modify all settings back to their default values.
 * This can not be undone, so make sure to save the URL to your background image, or remember the set color, if you wish to restore them.
 * Using this button will not refresh the style that has already been saved.
 
-### Force Update
-
-* By default, this script checks GitHub-Dark's version number contained in its [package.json](https://github.com/StylishThemes/GitHub-Dark/blob/master/package.json#L3) a maximum of once per day (twenty-four hours).
-* If an update is available and the script is still within its twenty-four hour period, click this button ignore the set version and load the github dark core style.
-* A drop-up menu button is included which reveals an empty text box. Paste in a complete ["raw" GitHub Dark style](https://github.com/StylishThemes/GitHub-Dark/blob/master/github-dark.css), with included changes to test. The style will automatically be processed and applied (triggered by a "paste" event). This modified style is *only available until* the page is reloaded - most GitHub pages are loaded via ajax.
-
 ## Keyboard shortcuts
 
 * Open settings panel: <kbd>g</kbd>, then <kbd>0</kbd> (zero) within one second of each other
 * Toggle GitHub Dark style: <kbd>g</kbd>, then <kbd>-</kbd> (minus) within one second of each other.
 * Press <kbd>?</kbd> to see these and other built-in GitHub shortcuts.
+
+## Debugging
+
+* In version 2.0+, you'll need to use the userscript browser addon menu to toggle the debug logging.
+* Click on "GitHub Dark Script debug logging".
+  * Chrome (Tampermonkey)
+  ![debug-chrome](https://cloud.githubusercontent.com/assets/136959/15806724/fe1fb0be-2b0f-11e6-8318-685ff1bbe5f8.png)
+  * Firefox (Greasemonkey)
+  ![debug-firefox](https://cloud.githubusercontent.com/assets/136959/15806745/5e4aa250-2b10-11e6-890e-9bcaeeaf2d35.png)
+* A prompt popup will open:
+  * Enter "true" to enable console logging.
+  * Enter "false" to disable console logging.
+* Press <kbd>F12</kbd> to open the browser development panel, then check the console tab.
+* The debug mode will persist until the above steps are repeated to toggle the mode.
