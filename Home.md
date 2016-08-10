@@ -1,4 +1,4 @@
-Home | [[Toggles]] | [[Install]]
+Home | [[Toggles]] | [[Install]] | [[Extras]]
 
 Sections: [Using the Script](#using-the-script) ( [Enable GitHub-Dark](#enable-github-dark) | [Color](#color) | [Background image](#background-image) | [Background type](#background-type) | [Background image attachment](#background-image-attachment) | [Code theme](#code-theme) | [Code font name](#code-font-name) | [Code tab size](#code-tab-size) | [Code wrap](#code-wrap) | [Toggle code wrap](#toggle-code-wrap) | [Toggle monospace font](#toggle-monospace-font) | [Toggle diff files](#toggle-diff-files) | [Reset All Settings](#reset-all-settings) | [Force Update](#force-update) ) | [Keyboard shortcuts](#keyboard-shortcuts) | [Debugging](#debugging)
 

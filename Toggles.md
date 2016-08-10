@@ -1,4 +1,4 @@
-[[Home]] | Toggles | [[Install]]
+[[Home]] | Toggles | [[Install]] | [[Extras]]
 
 Sections: [Code Wrap Toggle](#code-wrap-toggle) | [Monospace Font Toggle](#monospace-font-toggle) | [Diff File View Toggle](#diff-file-view-toggle)
 
