@@ -1,6 +1,6 @@
 Home | [[Toggles]] | [[Install]] | [[Extras]]
 
-Sections: [Using the Script](#using-the-script) ( [Enable GitHub-Dark](#enable-github-dark) | [Color](#color) | [Background image](#background-image) | [Background type](#background-type) | [Background image attachment](#background-image-attachment) | [Code theme](#code-theme) | [Code font name](#code-font-name) | [Code tab size](#code-tab-size) | [Code wrap](#code-wrap) | [Toggle code wrap](#toggle-code-wrap) | [Toggle monospace font](#toggle-monospace-font) | [Toggle diff files](#toggle-diff-files) | [Reset All Settings](#reset-all-settings) | [Force Update](#force-update) ) | [Keyboard shortcuts](#keyboard-shortcuts) | [Debugging](#debugging)
+Sections: [Using the Script](#using-the-script) ( [Enable GitHub-Dark](#enable-github-dark) | [Color](#color) | [Background image](#background-image) | [Background type](#background-type) | [Background image attachment](#background-image-attachment) | [Themes](#themes) | [Code font name](#code-font-name) | [Code tab size](#code-tab-size) | [Code wrap](#code-wrap) | [Toggle code wrap](#toggle-code-wrap) | [Toggle monospace font](#toggle-monospace-font) | [Toggle diff files](#toggle-diff-files) | [Reset All Settings](#reset-all-settings) | [Force Update](#force-update) ) | [Keyboard shortcuts](#keyboard-shortcuts) | [Debugging](#debugging)
 
 ## Script Setup
 
@@ -10,7 +10,7 @@ Once GitHub Dark Script is installed, open the options menu by clicking on your 
 
 These options are the same as the [Stylish userstyle options](https://userstyles.org/styles/37035/github-dark) with two additions: Enable and Wrap (explained below)
 
-![github-dark script settings panel](https://cloud.githubusercontent.com/assets/136959/12854563/fdaf38bc-cbff-11e5-88b3-ceb8d1a19a9f.png)
+![github-dark script settings panel](https://cloud.githubusercontent.com/assets/136959/22908590/022f56d8-f215-11e6-954c-decc9ecbd259.png)
 
 ### Enable GitHub-Dark
 
@@ -46,11 +46,15 @@ These options are the same as the [Stylish userstyle options](https://userstyles
 * Fixed - the background image remains fixed no matter how the page scrolls.
 * The setting will immediately take effect.
 
-### Code theme
+### Themes
 
-* There are numerous code syntax highlighting themes available.
+* There are 3 areas where different syntax highlighting themes are available.
+  * GitHub theme: GitHub uses their own PrettyLights syntax highlighter for a majority of their site, including gists.
+  * CodeMirror theme: Used by all GitHub online editors for syntax highlighting.
+  * Jupyter theme: Syntax theme used by embedded Jupyter pages ([example page](https://github.com/sujitpal/statlearning-notebooks/blob/master/src/chapter2.ipynb)).
+* There are a limited number code syntax highlighting themes available for each area.
 * The setting will immediately take effect once the selected theme has loaded.
-* To see all available themes, use [this demo](https://stylishthemes.github.io/GitHub-Dark/).
+* To see all available GitHub themes, use [this demo](https://stylishthemes.github.io/GitHub-Dark/).
 * To [request a theme](https://github.com/StylishThemes/GitHub-Dark/issues), or submit a theme (using [this template](https://github.com/StylishThemes/GitHub-Dark/blob/master/themes/template/template.css); please see the [contributing guidelines](https://github.com/StylishThemes/GitHub-Dark/blob/master/CONTRIBUTING.md) first).
 
 ### Code font name
