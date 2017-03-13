@@ -17,4 +17,4 @@
 3. Install "GitHub Dark Script":
   * Click here: [install](https://raw.githubusercontent.com/StylishThemes/GitHub-Dark-Script/master/github-dark-script.user.js).
   * Or, install from [GreasyFork](https://greasyfork.org/en/scripts/15562).
-  * Or, install from [OpenUserJS](https://openuserjs.org/users/StylishThemes/scripts)
+  * Or, install from [OpenUserJS](https://openuserjs.org/users/StylishThemes/scripts).
