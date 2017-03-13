@@ -55,7 +55,11 @@ These options are the same as the [Stylish userstyle options](https://userstyles
 * There are a limited number code syntax highlighting themes available for each area.
 * The setting will immediately take effect once the selected theme has loaded.
 * To see all available GitHub themes, use [this demo](https://stylishthemes.github.io/GitHub-Dark/).
-* To [request a theme](https://github.com/StylishThemes/GitHub-Dark/issues), or submit a theme (using [this template](https://github.com/StylishThemes/GitHub-Dark/blob/master/themes/template/template.css); please see the [contributing guidelines](https://github.com/StylishThemes/GitHub-Dark/blob/master/CONTRIBUTING.md) first).
+* To [request a theme](https://github.com/StylishThemes/GitHub-Dark/issues) open an issue.
+* To submit a theme, please see the [contributing guidelines](https://github.com/StylishThemes/GitHub-Dark/blob/master/CONTRIBUTING.md) first, then use one of the following templates to create a theme:
+  * [GitHub template](https://github.com/StylishThemes/GitHub-Dark/blob/master/themes/src/_template-github.css) (based on GitHub's [PrettyLights syntax highligter](https://github.com/primer/github-syntax-dark)) or try out the [GitHub-syntax-theme-generator](https://github.com/primer/github-syntax-theme-generator); either way you'll likely be manually creating the theme.
+  * [CodeMirror template](https://github.com/StylishThemes/GitHub-Dark/blob/master/themes/src/_template-codemirror.css).
+  * [Jupyter template](https://github.com/StylishThemes/GitHub-Dark/blob/master/themes/src/_template-jupyter.css) (based on Pygments).
 
 ### Code font name
 
