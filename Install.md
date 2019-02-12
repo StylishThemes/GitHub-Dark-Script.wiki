@@ -11,7 +11,7 @@
   * Microsoft Edge - install [Tampermonkey](https://www.microsoft.com/store/p/tampermonkey/9nblggh5162s).
   * Opera - install [Tampermonkey](https://tampermonkey.net/?ext=dhdg&browser=opera) or [Violent Monkey](https://addons.opera.com/en/extensions/details/violent-monkey/).
   * Qupzilla - no additional software required.
-  * Safari - install [Tampermonkey](https://tampermonkey.net/?ext=dhdg&browser=safari).
+  * Safari - install [Tampermonkey](https://tampermonkey.net/?ext=dhdg&browser=safari). **Currently does not work on Safari**
   * UC Browser - install [Tampermonkey](https://tampermonkey.net/?ext=dhdg&browser=ucweb).
 
 3. Install "GitHub Dark Script":
